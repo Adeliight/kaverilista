@@ -1,0 +1,51 @@
+body { 
+    font-family: Arial; 
+    margin: 20px; 
+}
+
+#nimiForm {
+    display: flex;
+    gap: 10px;
+    margin: 20px;
+    padding: 16px;
+    background-color: #f5f5f5;
+    border-radius: 10px;
+    max-width: 540px;
+}
+
+#nimiForm button {
+    min-width: 100px;
+    padding: 10px 14px;
+    font-size: 14px;
+    border: 0px;
+    border-radius: 6px;
+    cursor: pointer;
+    background-color: #007bff;
+    color: white;
+}
+
+#submitBtn:hover {
+    background-color: #0056b3;
+}
+
+#poistaBtn {
+    background-color: #dc3545;
+}
+
+#poistaBtn:hover {
+    background-color: #b02a37;
+}
+
+#jarjesta {
+    padding: 10px 16px;
+    font-size: 14px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    background-color: #28a745;
+    color: white;
+}
+
+#jarjesta:hover {
+    background-color: #1e7e34;
+}
